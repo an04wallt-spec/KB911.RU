@@ -1,7 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://kb911.ru/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://kb911.ru/drawings.html</loc><lastmod>2026-10-16</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://kb911.ru/3d-models.html</loc><lastmod>2026-10-16</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://kb911.ru/photos.html</loc><lastmod>2026-10-16</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://kb911.ru/3d-models.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url>
+    <loc>https://kb911.ru/photos.html</loc><lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://kb911.ru/photos/01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kb911.ru/photos/02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kb911.ru/photos/03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kb911.ru/photos/04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kb911.ru/photos/05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kb911.ru/photos/06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kb911.ru/photos/07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kb911.ru/photos/08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kb911.ru/photos/09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kb911.ru/photos/10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kb911.ru/photos/11.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kb911.ru/photos/12.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kb911.ru/photos/13.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kb911.ru/photos/14.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kb911.ru/photos/15.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kb911.ru/photos/16.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kb911.ru/photos/17.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kb911.ru/photos/18.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kb911.ru/photos/19.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kb911.ru/photos/20.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://kb911.ru/models/prihozhaya.html</loc></url>
+  <url><loc>https://kb911.ru/models/spalnya_01.html</loc></url>
+  <url><loc>https://kb911.ru/models/kabinet.html</loc></url>
+  <url><loc>https://kb911.ru/models/komod.html</loc></url>
 </urlset>
