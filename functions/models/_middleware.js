@@ -7,7 +7,7 @@ export async function onRequestGet(context) {
       !(response.headers.get('Content-Type') || '').toLowerCase().includes('text/html')) return response;
   return new HTMLRewriter().on('body', {
     element(element) {
-      element.append('<script defer src="https://webstat.an04wallt.workers.dev/tracker.js"></script>', {html: true});
+      element.append('<script defer src="https://webstat.an04wallt.workers.dev/tracker.js"></script><script defer src="/site-analytics.js"></script>', {html: true});
     }
   }).transform(response);
 }
